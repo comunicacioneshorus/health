@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conoce más de Horus Healths</title>
+    <link rel="stylesheet" href="conocemas.css">
+</head>
+<body>
+<!-- ====== HEADER ====== -->
+<header>
+<div class="caja-header">
+    <div class="caja-logo">
+        <a href="index.html" rel="noopener noreferrer"><img class="logo-banner" src="IMG/LOGO-HORUS.png" alt="Imagen"></a>
+    </div>
+    <div class="caja-navegacion">
+        <nav>
+            <ul>
+                <li><a href="conocemas.html">Empresa</a></li>
+                <li><a href="contactanos.html">Contacto</a></li>
+                <li><a href="https://drive.google.com/drive/u/1/folders/1O_R_mRt7PTDemYGj2sCUNhuJ4Ln4FX0K" target="_blank" rel="noopener noreferrer">Recursos</a></li>
+            </ul>
+        </nav>
+    </div>
+</div>
+</header>
+<!-- BANNER PRINCIPAL -->
+<section class="caja-banner">
+    <video autoplay muted loop playsinline class="video-fondo">
+        <source src="IMG/video-comprimido.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div> <!--crea el color con transparencia sobre el video.-->
+
+    <div class="banner-contenido">
+        <h2>
+            Contribuimos al fortalecimiento del sector salud mediante el desarrollo de softwares especializados, impulsando eficiencia y calidad en las instituciones.
+        </h2>
+        <a href="#" class="boton-banner">Visualiza nuestro portafolio</a>
+    </div>
+</section>
+<!--SECCION MISIÓN Y VISION-->
+<section>
+    <div class="fondo-campo">
+        <div class="contenido-mision-vision">
+            <div class="caja-mv">
+                    <img class="imagen-mv" src="IMG/mision.png">
+                <h2>Misión</h2>
+                <p>En Horus Health unimos la inteligencia artificial con la humanidad para transformar la salud en una experiencia más cercana, eficiente y de calidad.</p>
+            </div>
+            <div class="caja-mv">
+                    <img class="imagen-mv" src="IMG/vision.png" alt="">
+                <h2>Visión</h2>
+                <p>En Horus Health buscamos ser referentes en la transformación digital en salud, integrando inteligencia artificial y tecnología con un enfoque humano, para construir el futuro del cuidado médico.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!--SECCIÓN COMO LO HACEMOS-->
+<section class="caja-contenido">
+            <div class="titulo-hacemos">
+                <h2>Como lo hacemos</h2>
+                <p>En Horus Health nos especializamos en transformar el sector de la salud a través de soluciones tecnológicas innovadoras.</p>
+            </div>
+    <div class="contenido-carrusel">
+            <div class="carrusel">
+                <img class="imagenes" src="IMG/innovación-img.png" alt="img-innovación">
+                <h2>Innovación</h2>
+                <p>Impulsamos soluciones tecnológicas creativas y disruptivas que transforman la gestión en salud.</p> 
+            </div>
+            <div class="carrusel">
+                <img class="imagenes" src="IMG/humanizacion-img.png" alt="img-humanizacion">
+                <h2>Humanización</h2>
+                <p>Detrás de cada dato y cada sistema está la vida de un paciente; por eso, nuestra tecnología siempre se orienta al servicio humano.</p>
+            </div>
+            <div class="carrusel">
+                <img class="imagenes" src="IMG/confiabilidad-img.png" alt="img-confiabilidad">
+                <h2>Confiabilidad</h2>
+                <p>Garantizamos seguridad, cumplimiento normativo y transparencia en cada solución que ofrecemos.</p>
+            </div>
+        </div>    
+</section>
+<!--SECCIÓN NUESTRA TRAYECTORÍA-->
+<section class="caja-trayectoria">
+    <div class="nuestra-trayectoria"> 
+            <h2>Nuestra trayectoría</h2> 
+            <p>Estas son algunas de las marcas con las que hemos colaborado.
+            ¡Será genial tenerte aquí!</p>     
+    </div>
+        <div class="caja-img"> 
+            <img class="logos" src="IMG/sumi-black.png" alt="">
+            <img class="logos" src="IMG/fomag-black.png" alt="">
+            <img class="logos" src="IMG/medicina-black.png" alt="">
+            <img class="logos" src="IMG/ferro-black.png" alt="">
+            <img class="logos" src="IMG/ecoimagen-black.png" alt="">
+        </div>
+</section> 
+<!--FOOTER PÁGINA WEB-->
+<footer>
+   <section class="fondo">
+    <div class="espaciado">
+        <div class="caja1">
+                <div class="informacion">
+                    <h2>Empresa</h2>
+                    <a href="conoce-mas.html" class="link-efecto">Acerca de nosotros</a>
+                    <a href="contacto.html" class="link-efecto">Contáctanos</a>
+                </div>
+                <div class="informacion">
+                    <h2>Legal</h2>
+                        <a href="privacidad-aviso.html" target="_blank" class="link-efecto">Aviso de Privacidad</a>
+                    <a href="tratamiento-datos.html" target="_blank" class="link-efecto">Política de Datos Personales</a>
+                </div>
+                <div class="caja2">
+                    <a href="https://www.instagram.com/horus.health?igsh=a3d0ZWJ5amlkbWts&utm_source=qr" target="_blank" rel="noopener noreferrer">
+                        <img class="footer-imagen" src="IMG/logo-footer.png">
+                    </a>
+                </div>
+        </div>
+    </div>
+    </section>
+</footer>   
+  <script>
+    window.addEventListener("scroll", function() {
+      const header = document.querySelector("header");
+      if (window.scrollY > 50) {
+        header.classList.add("fixed");
+      } else {
+        header.classList.remove("fixed");
+      }
+    });
+  </script>     
+</body>
+</html>  

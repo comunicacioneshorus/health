@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aviso de Privacidad — Horus Health</title>
+  <meta name="description" content="Aviso de Privacidad de Horus Health. Información sobre tratamiento de datos, cookies y derechos de los titulares." />
+  <link rel="stylesheet" href="privacidad-aviso.css">
+</head>
+<body>
+  <main class="container" role="main">
+    <h1>Aviso de Privacidad</h1>
+    <p class="small">Última actualización: <strong>octubre de 2025</strong></p>
+
+    <p>En <strong>Horus Health</strong> valoramos y protegemos la privacidad de las personas que visitan nuestro sitio web. 
+      Este Aviso de Privacidad se emite en cumplimiento de la <em>Ley 1581 de 2012</em> y normas complementarias de Colombia 
+      y tiene por objeto informar el manejo que damos a la información relacionada con los visitantes del portal.</p>
+
+    <h2>1. Finalidad del tratamiento de datos</h2>
+    <p>El sitio web de Horus Health <strong>no recopila ni almacena datos personales</strong> de sus visitantes. 
+      El contenido del portal tiene únicamente fines informativos y promocionales sobre nuestros productos y servicios de software. 
+      En caso de que en el futuro se habiliten formularios de contacto, suscripción u otros mecanismos de recolección de datos, 
+      se informará de manera previa, expresa y clara la finalidad del tratamiento y se solicitará la autorización correspondiente.</p>
+
+    <h2>2. Derechos de los titulares</h2>
+    <p>Los titulares de datos personales tienen el derecho de conocer, actualizar y rectificar sus datos; 
+      solicitar prueba de la autorización otorgada para el tratamiento; ser informados sobre el uso que se da a sus datos; 
+      presentar quejas ante la Superintendencia de Industria y Comercio (SIC); y revocar la autorización o solicitar la supresión de los datos 
+      cuando no se respeten los principios y garantías legales.</p>
+
+    <h2>3. Transferencia de datos</h2>
+    <p>Horus Health no realiza transferencia ni transmisión internacional de datos personales a través de este sitio web, 
+      puesto que no almacena información personal de los visitantes. 
+      Si en el futuro se llegaran a realizar transferencias, se garantizará el cumplimiento de las disposiciones legales aplicables 
+      y se informará oportunamente a los titulares.</p>
+
+    <h2>4. Uso de cookies</h2>
+    <p>Podemos usar cookies técnicas y analíticas de carácter no identificable que nos ayudan a mejorar la experiencia de navegación 
+      y el rendimiento del sitio. Estas cookies <strong>no permiten identificar al usuario</strong> ni recopilan datos personales. 
+      Usted puede configurar su navegador para aceptar, bloquear o eliminar las cookies en cualquier momento.</p>
+
+    <h2>5. Procedimiento para ejercer derechos</h2>
+    <p>Si en algún momento se llegaran a recolectar datos personales, los titulares podrán ejercer los derechos de consulta, 
+      actualización, rectificación, supresión y revocatoria comunicándose al correo electrónico:</p>
+    <p><a class="mailto" href="mailto:comunicaciones.horus@sumimedical.com">comunicaciones.horus@sumimedical.com</a></p>
+    <p class="small">Las solicitudes serán atendidas de conformidad con los plazos y procedimientos establecidos por la legislación colombiana vigente.</p>
+
+    <h2>6. Vigencia del aviso</h2>
+    <p>El presente Aviso de Privacidad entra en vigencia a partir de su publicación en el sitio web de Horus Health y permanecerá vigente 
+      hasta que se publique una versión actualizada. Cualquier modificación será comunicada en este mismo espacio.</p>
+
+    <div class="footer">Horus Health — Medellín, Colombia</div>
+  </main>
+
+  <!-- Banner simple de cookies -->
+  <div id="cookieBanner" class="cookie-banner" role="region" aria-label="Aviso de cookies" style="display:none">
+    <p>Usamos cookies técnicas y analíticas para mejorar la experiencia en este sitio. No recopilamos datos personales mediante cookies.</p>
+    <button id="acceptCookies" class="btn btn-accept">Aceptar</button>
+    <button id="closeCookies" class="btn btn-close">Cerrar</button>
+  </div>
+
+  <script>
+    (function(){
+      try {
+        var accepted = localStorage.getItem('hh_cookies_accepted');
+        var banner = document.getElementById('cookieBanner');
+        if(!accepted){ banner.style.display='flex'; }
+        document.getElementById('acceptCookies').addEventListener('click',function(){
+          localStorage.setItem('hh_cookies_accepted','1'); banner.style.display='none';
+        });
+        document.getElementById('closeCookies').addEventListener('click',function(){
+          banner.style.display='none';
+        });
+      } catch(e){ /* ignore */ }
+    })();
+  </script>
+</body>
+</html>

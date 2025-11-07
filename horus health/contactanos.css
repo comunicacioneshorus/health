@@ -1,0 +1,271 @@
+/* =====================================================
+   HORUS HEALTH - ESTILOS PRINCIPALES
+   ===================================================== */
+
+/* ====== RESET Y CONFIGURACIÓN GENERAL ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+/* ====== HEADER ====== */
+header {
+  position: relative; /* ya no fijo */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease; /* para una animación suave */
+  box-shadow: none;
+}
+
+header.fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.16);
+}
+
+/* ====== MENÚ DE NAVEGACIÓN ====== */
+.caja-header {
+    max-width: 1080px;
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+    background-color: white; 
+
+}
+
+.caja-logo img {
+    width: 30%; 
+}
+
+.caja-navegacion ul {
+    display: flex;
+    list-style: none;
+    gap: 40px; 
+    margin: 0;
+    padding: 0;
+    
+}
+
+.caja-navegacion li a {
+    text-decoration: none;
+    font-weight: 00;
+    color: #002b45; 
+    font-family: sans-serif;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.caja-navegacion li a:hover {
+    color: #c68900; 
+}
+
+/* SECCIÓN DE CONTACTO / SOPORTE */
+.caja-soporte {
+  background-image: url(css/fondohapi-gradient.jpg);
+  background-size: cover;         /* Hace que la imagen cubra toda el área */
+  background-position: center;    /* Centra la imagen */
+  background-repeat: no-repeat;   /* Evita que se repita */
+  min-height: 80vh;              /* Ocupa toda la altura de la ventana */
+  width: 100%;                    /* Asegura que cubra todo el ancho */
+  padding: 50px;
+  display: flex;
+  align-items: center;            /* Centra verticalmente el contenido */
+}
+
+.caja-contenido-gif {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between; /* Separa texto y GIF */
+  align-items: center;
+}
+
+.contenido-soporte {
+  width: 60%;
+  text-align: center;
+}
+
+.contenido-soporte h2 {
+  color: #fff;
+  font-size: 50px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.contenido-soporte p {
+  font-size: 19px;
+  margin-bottom: 35px;
+  line-height: 1.6;
+  color: #fff;
+}
+
+.gif-hapi {
+  width: 40%;
+  display: flex;
+  justify-content: flex-end; /* Alinea la imagen al borde derecho */
+}
+
+/* BOTÓN */
+.caja-soporte button {
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.caja-soporte a {
+  font-size: 16px;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background-color: #25D366;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 1.0rem 1.5rem;
+  border-radius: 8px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.caja-soporte a:hover {
+  background-color: #1ebe5b;
+  transform: scale(1.09);
+}
+
+/* =====================================================
+   RESPONSIVE - HEADER + SECCIÓN SOPORTE
+   ===================================================== */
+
+/* ====== TABLETS GRANDES (≤ 1024px) ====== */
+@media (max-width: 1024px) {
+
+  /* HEADER */
+  header {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .caja-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .caja-logo img {
+    width: 40%;
+  }
+
+  .caja-navegacion ul {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  /* SECCIÓN SOPORTE */
+  .caja-soporte {
+    padding: 40px 20px;
+  }
+
+  .caja-contenido-gif {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .contenido-soporte {
+    width: 100%;
+  }
+
+  .contenido-soporte h2 {
+    font-size: 40px;
+  }
+
+  .contenido-soporte p {
+    font-size: 18px;
+  }
+
+  .gif-hapi {
+    width: 60%;
+    justify-content: center;
+  }
+}
+
+/* ====== TABLETS PEQUEÑAS Y MÓVILES GRANDES (≤ 768px) ====== */
+@media (max-width: 768px) {
+
+  /* HEADER */
+  .caja-logo img {
+    width: 55%;
+  }
+
+  .caja-navegacion ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  /* SOPORTE */
+  .contenido-soporte h2 {
+    font-size: 32px;
+  }
+
+  .contenido-soporte p {
+    font-size: 17px;
+  }
+
+  .gif-hapi {
+    width: 70%;
+  }
+
+  .caja-soporte a {
+    font-size: 15px;
+    padding: 0.9rem 1.2rem;
+  }
+}
+
+/* ====== MÓVILES (≤ 480px) ====== */
+@media (max-width: 480px) {
+
+  /* HEADER */
+  .caja-logo img {
+    width: 70%;
+  }
+
+  .caja-navegacion li a {
+    font-size: 16px;
+  }
+
+  /* SOPORTE */
+  .caja-contenido-gif {
+    gap: 30px;
+  }
+
+  .contenido-soporte h2 {
+    font-size: 27px;
+  }
+
+  .contenido-soporte p {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .gif-hapi {
+    width: 85%;
+  }
+
+  .caja-soporte a {
+    font-size: 14px;
+    padding: 0.8rem 1rem;
+  }
+}

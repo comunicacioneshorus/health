@@ -1,0 +1,710 @@
+/* =====================================================
+   HORUS HEALTH - ESTILOS PRINCIPALES
+   ===================================================== */
+
+/* ====== RESET Y CONFIGURACIÓN GENERAL ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+/* ====== HEADER ====== */
+header {
+  position: relative; /* ya no fijo */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease; /* para una animación suave */
+  box-shadow: none;
+}
+
+header.fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.16);
+}
+
+/* ====== MENÚ DE NAVEGACIÓN ====== */
+.caja-header {
+    max-width: 1080px;
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+    background-color: white; /* o el color de fondo que prefieras */
+}
+
+.caja-logo img {
+    width: 30%; 
+}
+
+.caja-navegacion ul {
+    display: flex;
+    list-style: none;
+    gap: 40px; /* espacio entre los elementos del menú */ 
+}
+
+.caja-navegacion li a {
+    text-decoration: none;
+    font-weight: 00;
+    color: #002b45; /* azul oscuro según la imagen */
+    font-family: sans-serif;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.caja-navegacion li a:hover {
+    color: #c68900; /* un tono dorado o similar al del logo */
+}
+
+/* ====== BANNER PRINCIPAL ====== */
+.banner {
+    background: linear-gradient(135deg, #061a2b 0%, #143762 50%, #061a2b 100%);
+    padding: 130px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+}
+
+.banner h1 {
+    color: white;
+    font-size: 50px;
+    margin: 0;
+    max-width: 900px;
+}
+.banner button {
+    margin-top: 20px;
+    padding: 13px 25px;
+    background-color: #bd830f;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+}
+
+.banner button:hover {
+    background-color: #d4941a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.banner button a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight:600;   
+}
+
+/* ====== SECCIÓN QUIÉNES SOMOS ====== */
+.quienes-somos {
+    background-color: #ffffff
+}
+
+.foro {
+    max-width: 1080px;
+    margin: 0 auto; 
+    display: flex;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.contenido {
+    width: 50%;
+}
+
+.quienes-somos h1 {
+    font-size: 50px;
+    color: #d4941a;
+    margin-bottom: 15px;
+}
+
+.quienes-somos p {
+    font-size: 17px;
+    color: #333;
+    font-weight: 300;
+    line-height: 1.3;
+}
+
+.sumi{
+  width: 80%;
+}
+
+.caja-sumi {
+    width: 50%;
+   
+}
+/*SECCIÓN GESTIÓN INTEGRAL EN SALUD */
+.caja-grande {
+    background-color: #ffffff;
+    background-image: url(fondo-gradient.pn);
+  background-size: cover;
+  background-position: center;
+  padding: 50px;
+}
+
+.modulo {
+  background-color: #f4f4f4;
+  width: 30%;
+  text-align: center;
+  line-height: 1.3;
+  padding: 30px; 
+  border-radius: 5%;
+  box-shadow: 2px 2px rgba(0, 0, 0, 0.1);
+  position: relative; /* Necesario para ubicar el pseudo-elemento */
+}
+
+/* Barra amarilla debajo de cada tarjeta */
+.modulo::after {
+  content: "";
+  position: absolute;
+  bottom: -12px; /* distancia hacia abajo */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50%;
+  height: 12px;
+  background-color: #d4941a; /* amarillo */
+  border-radius: 5px;
+}
+
+/* (Opcional) animación al pasar el mouse */
+.modulo:hover::after {
+  width: 90%;
+  transition: width 0.3s ease;
+}
+
+.modulo p {
+  color: #0a1d35;
+  padding: 5px;
+  text-align: center;
+}
+
+.titulo {
+  margin-bottom: 30px;
+}
+
+.titulo h2 {
+  font-size: 50px;
+  color: #d4941a;
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+.titulo p {
+  font-size: 18px;
+  color: #333;
+  text-align: center;
+}
+
+.iconos {
+  padding: 10px;
+  font-size: 80px;
+}
+
+.cajas {
+  max-width: 1080px;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  margin-bottom: 35px;
+}
+
+.cajas h2 {
+  font-size: 27px;
+  color: #0a1d35;
+}
+
+.cajas p {
+  font-size: 18px;
+  color: #06213a;
+}
+
+/*SECCIÓN ACCEDE A TU SOFTWARE*/ 
+
+/* SECCIÓN PRINCIPAL */
+.link-logos {
+  background-image: url(css/fondohapi-gradient.jpg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 1rem;
+}
+
+/* CONTENEDOR GENERAL */
+.tablet-estilo {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* MUÑECO A LA IZQUIERDA */
+.hapi-brazo {
+  width: 390px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* CONTENEDOR DE LA TABLET */
+.tablet-contenedor {
+  position: relative;
+  width: 80%;
+}
+
+/* IMAGEN DE LA TABLET */
+.tablet {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* CONTENIDO DENTRO DE LA TABLET */
+.contenido-tablet {
+  position: absolute;
+  top: 23%;
+  left: 23%;
+  right: 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  
+}
+
+.contenido-tablet h2 {
+    font-size: 45px;
+    color: #d4941a;
+    margin-bottom: 5px;
+}
+
+.contenido- p {
+  font-size: 16px;
+  max-width: 400px;
+  margin: 0 auto;
+  color: #555;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+/* LOGOS DENTRO DE LA TABLET */
+.caja-logos {
+  background-color: #ffffff;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  gap: 15px;
+  margin-top: 1.5rem;
+  max-width: 400PX;
+  gap: 20px 50px;
+}
+
+.logo-estilo {
+  width: 100px;
+  height: auto;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  display: flex;
+}
+
+.logo-estilo:hover {
+  transform: scale(1.08);
+  filter: brightness(1.1);
+}
+
+/*FOOTER PÁGINA WEB*/  
+.fondo {
+  background-color: #0a1d35; /* ejemplo de fondo oscuro */
+  padding: 5%;
+}
+
+.espaciado {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.caja1 {
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.caja2 {
+  width: 30px;
+}
+
+.caja2 :hover {
+    transform: scale(1.1);
+}
+
+.footer-imagen {
+    width: 300px;
+}
+
+.informacion {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.informacion h2 {
+    font-size: 25px;
+    color: #d4941a;
+}
+
+.informacion a {
+    font-size: 16px;
+}
+
+.link-efecto {
+  position: relative;
+  color: white;
+  text-decoration: none;
+}
+
+.link-efecto::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0%;
+  height: 1px;
+  background-color: #d4941a;
+  transition: width 0.3s ease;
+}
+
+.link-efecto:hover::after {
+  width: 100%;
+}
+
+/*SECCIÓN CARRUSEL SOFTWARE CON RESPALDO*/
+.completo-caja {
+  background-color: #ffffff;
+  padding: 60px;
+}
+
+.seccion-carrusel h2 {
+  font-size: 40px;
+  color: #d4941a;
+  padding-bottom: 25px;
+}
+
+.seccion-carrusel p {
+  font-size: 18px;
+  color: #333;
+  padding-bottom: 25px;
+}
+
+.seccion-carrusel {
+  max-width: 1080px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.contenido-tamaño {
+  max-width: 1080px;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  text-align: center;
+  gap: 22px;
+}
+
+.imagen-cuadricula {
+  width: 300px;
+  padding-bottom: 20px;
+  border-radius: 5px;
+}
+
+.cuadricula {
+  width: 60%;
+}
+
+.cuadricula h2 {
+  font-size: 25px;
+  padding-bottom: 15px;
+  color: #088fc9;
+}
+
+.cuadricula p {
+  font-size: 17px;
+  color: #333;
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN - HORUS HEALTH
+   ===================================================== */
+
+/* ====== TABLETS GRANDES (≤ 1024px) ====== */
+@media (max-width: 1024px) {
+  .caja-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .caja-logo img {
+    width: 45%;
+  }
+
+  .caja-navegacion ul {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .banner {
+    flex-direction: column;
+    padding: 100px 40px;
+    gap: 20px;
+  }
+
+  .banner h1 {
+    font-size: 40px;
+    max-width: 700px;
+  }
+
+  .foro {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .contenido,
+  .caja-sumi {
+    width: 100%;
+  }
+
+  .cajas {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .modulo {
+    width: 45%;
+  }
+
+  .tablet-estilo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .tablet-contenedor {
+    width: 100%;
+  }
+
+  .hapi-brazo {
+    width: 300px;
+  }
+
+  .contenido-tablet {
+    position: absolute;
+    top: 18%;
+    left: 15%;
+    right: 10%;
+  }
+
+  .contenido-tablet h2 {
+    font-size: 35px;
+  }
+
+  .footer-imagen {
+    width: 250px;
+  }
+
+  .caja1 {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+  }
+
+  .informacion h2 {
+    font-size: 22px;
+  }
+
+  .informacion a {
+    font-size: 15px;
+  }
+}
+
+/* ====== TABLETS PEQUEÑAS Y MÓVILES GRANDES (≤ 768px) ====== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 15px 10px;
+  }
+
+  .caja-navegacion ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .banner {
+    padding: 80px 25px;
+  }
+
+  .banner h1 {
+    font-size: 32px;
+  }
+
+  .banner button a {
+    font-size: 18px;
+  }
+
+  .quienes-somos h1 {
+    font-size: 40px;
+  }
+
+  .quienes-somos p {
+    font-size: 16px;
+  }
+
+  .modulo {
+    width: 100%;
+    margin-bottom: 25px;
+  }
+
+  .titulo h2 {
+    font-size: 40px;
+  }
+
+  .titulo p {
+    font-size: 16px;
+  }
+
+  .contenido-tablet {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    right: 10%;
+  }
+
+  .contenido-tablet h2 {
+    font-size: 30px;
+  }
+
+  .caja-logos {
+    gap: 15px;
+  }
+
+  .logo-estilo {
+    width: 80px;
+  }
+
+  .contenido-tamaño {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .cuadricula {
+    width: 100%;
+  }
+
+  .imagen-cuadricula {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .footer-imagen {
+    width: 200px;
+  }
+
+  .espaciado {
+    text-align: center;
+  }
+}
+
+/* ====== MÓVILES (≤ 480px) ====== */
+@media (max-width: 480px) {
+  .caja-logo img {
+    width: 70%;
+  }
+
+  .banner {
+    padding: 60px 20px;
+  }
+
+  .banner h1 {
+    font-size: 26px;
+  }
+
+  .banner button {
+    padding: 10px 20px;
+  }
+
+  .banner button a {
+    font-size: 16px;
+  }
+
+  .quienes-somos h1 {
+    font-size: 32px;
+  }
+
+  .quienes-somos p {
+    font-size: 15px;
+  }
+
+  .titulo h2 {
+    font-size: 32px;
+  }
+
+  .titulo p {
+    font-size: 15px;
+  }
+
+  .iconos {
+    font-size: 60px;
+  }
+
+  .modulo p {
+    font-size: 15px;
+  }
+
+  .contenido-tablet h2 {
+    font-size: 26px;
+  }
+
+  .caja-logos {
+    gap: 10px;
+  }
+
+  .logo-estilo {
+    width: 65px;
+  }
+
+  .seccion-carrusel h2 {
+    font-size: 28px;
+  }
+
+  .seccion-carrusel p {
+    font-size: 16px;
+  }
+
+  .footer-imagen {
+    width: 180px;
+  }
+
+  .informacion h2 {
+    font-size: 20px;
+  }
+
+  .informacion a {
+    font-size: 14px;
+  }
+}

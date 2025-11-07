@@ -1,0 +1,99 @@
+:root {
+  --bg: #f8f9fa;
+  --card: #ffffff;
+  --accent: #d4941a;
+  --text: #222;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 24px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 28px auto;
+  background: var(--card);
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(16, 24, 40, 0.06);
+}
+
+h1 {
+  text-align: center;
+  color: var(--accent);
+  margin-top: 0;
+}
+
+h2 {
+  color: #111;
+  margin-bottom: 6px;
+}
+
+p {
+  line-height: 1.6;
+  margin: 0 0 12px;
+}
+
+.small {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.mailto {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #666;
+  text-align: center;
+}
+
+/* Banner de cookies */
+.cookie-banner {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  background: #fff;
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(16, 24, 40, 0.12);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cookie-banner p {
+  margin: 0;
+  flex: 1;
+}
+
+.btn {
+  border: 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-accept {
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn-close {
+  background: #e9ecef;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 18px;
+  }
+}

@@ -1,0 +1,585 @@
+/* =====================================================
+   HORUS HEALTH - ESTILOS PRINCIPALES
+   ===================================================== */
+
+/* ====== RESET Y CONFIGURACIÓN GENERAL ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+/* ====== HEADER ====== */
+header {
+  position: relative; /* ya no fijo */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease; /* para una animación suave */
+  box-shadow: none;
+}
+
+header.fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.16);
+}
+
+/* ====== MENÚ DE NAVEGACIÓN ====== */
+.caja-header {
+    max-width: 1080px;
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+    background-color: white; /* o el color de fondo que prefieras */
+}
+
+.caja-logo img {
+    width: 30%; 
+}
+
+.caja-navegacion ul {
+    display: flex;
+    list-style: none;
+    gap: 40px; /* espacio entre los elementos del menú */ 
+}
+
+.caja-navegacion li a {
+    text-decoration: none;
+    font-weight: 00;
+    color: #002b45; /* azul oscuro según la imagen */
+    font-family: sans-serif;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.caja-navegacion li a:hover {
+    color: #c68900; /* un tono dorado o similar al del logo */
+}
+
+/*BANNER PRINCIPAL*/
+.caja-banner {
+  position: relative;
+  width: 100%;
+  height: 80vh; /* Ocupa toda la altura de la pantalla */
+  overflow: hidden;
+}
+
+/* --- VIDEO DE FONDO --- */
+.video-fondo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ajusta el video al tamaño del contenedor */
+  z-index: 1;
+}
+
+/* --- CAPA CON TRANSPARENCIA --- */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 30, 60, 0.6); /* color con transparencia */
+  z-index: 2;
+}
+
+/* --- CONTENIDO DEL BANNER --- */
+.banner-contenido {
+  position: relative;
+  z-index: 3;
+  color: #fff;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 0 20px;
+}
+
+.banner-contenido h2 {
+  font-size: 1.9rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* --- BOTÓN --- */
+.boton-banner {
+  display: inline-block;
+  background-color: #d4941a;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 100px;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 20px;
+  transition: background 0.3s ease;
+}
+
+.boton-banner:hover {
+  background-color: #0077cc;
+}
+
+/*SECCIÓN MISIÓN Y VISIÓN*/
+.fondo-campo {
+    background-color: #fcfcfc;
+    padding: 50PX;
+}
+
+.contenido-mision-vision {
+    max-width: 1080px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.contenido-mision-vision h2 {
+    font-size: 50px;
+    color: #d4941a;
+    padding-bottom: 20px;
+}
+
+.contenido-mision-vision p {
+    font-size: 17px;
+    color: #333;
+}
+
+.caja-mv {
+    width: 48%;
+}
+
+.caja-imv {
+    width: 50%; 
+}
+
+.imagen-mv {
+    width: 350px;
+    padding-bottom: 25px;   
+}
+
+/*SECCIÓN COMO LO HACEMOS*/
+.titulo-hacemos {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.titulo-hacemos h2 {
+    font-size: 50px;
+    color: #d4941a;
+    padding-bottom: 20px;
+}
+
+.titulo-hacemos p {
+    font-size: 17px;
+    color: #333;
+    line-height: 1.0;
+}
+
+.caja-contenido {
+  background-color: #efefefc1;
+    padding: 5%;
+}
+
+.contenido-carrusel {
+    display: flex;
+    text-align: center;
+}
+
+.carrusel {
+    background-color: #fbfbfb;
+    border-radius: 3%;
+    padding: 1.5%;
+    width: 30%;
+    margin: 0 auto;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.carrusel h2 {
+    color: #002b45;
+    font-size: 28px;
+}
+
+.carrusel p {
+    color: #002b45;
+    font-size: 17px;
+    line-height: 1.3;
+}
+
+.imagenes {
+    width: 40%;
+}
+
+.carrusel::after {
+    content: "";
+    position: absolute;
+    bottom: -4%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50%; /* ajusta el largo */
+    height: 13px; /* ajusta el grosor */
+    background-color: #d4941a; /* color amarillo */
+    border-radius: 8px;
+}
+
+.carrusel:hover::after {
+  width: 90%;
+  transition: width 0.3s ease;
+}
+
+/* SECCIÓN NUESTRA TRAYECTORÍA */
+.caja-trayectoria {
+    background-color: #fcfcfc;
+    padding: 60px 80px;
+    text-align: center;
+}
+
+.nuestra-trayectoria h2 {
+    font-size: 50px;
+    color: #d4941a;
+    margin-bottom: 10px;
+}
+
+.nuestra-trayectoria p {
+    font-size: 17px;
+    color: #002b45;
+    margin-bottom: 40px;
+    line-height: 0.5;
+}
+
+.caja-img {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    gap: 40px; 
+}
+
+.logos {
+    width: 150px; 
+    height: auto;
+    transition: transform 0.3s ease;
+    opacity: 50%;
+}
+
+.logos:hover {
+    transform: scale(1.1); 
+}
+
+/*FOOTER PÁGINA WEB*/  
+.fondo {
+  background-color: #0a1d35; /* ejemplo de fondo oscuro */
+  padding: 5%;
+}
+
+.espaciado {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.caja1 {
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.caja2 {
+  width: 30px;
+}
+
+.footer-imagen {
+    width: 300px;
+}
+
+.informacion {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.informacion h2 {
+    font-size: 25px;
+    color: #d4941a;
+}
+
+.informacion a {
+    font-size: 16px;
+}
+
+.link-efecto {
+  position: relative;
+  color: white;
+  text-decoration: none;
+}
+
+.link-efecto::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0%;
+  height: 1px;
+  background-color: #d4941a;
+  transition: width 0.3s ease;
+}
+
+.link-efecto:hover::after {
+  width: 100%;
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN - HORUS HEALTH
+   ===================================================== */
+
+/* ====== TABLETS GRANDES (≤ 1024px) ====== */
+@media (max-width: 1024px) {
+
+  /* HEADER */
+  header {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .caja-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .caja-logo img {
+    width: 40%;
+  }
+
+  .caja-navegacion ul {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  /* BANNER CON VIDEO */
+  .banner-contenido h2 {
+    font-size: 1.6rem;
+  }
+
+  /* MISIÓN Y VISIÓN */
+  .contenido-mision-vision {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .caja-mv, 
+  .caja-imv {
+    width: 100%;
+  }
+
+  .imagen-mv {
+    width: 250px;
+  }
+
+  /* COMO LO HACEMOS */
+  .contenido-carrusel {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .carrusel {
+    width: 80%;
+  }
+
+  .imagenes {
+    width: 60%;
+  }
+
+  /* TRAYECTORIA */
+  .caja-img {
+    flex-wrap: wrap;
+    gap: 25px;
+  }
+
+  /* FOOTER */
+  .caja1 {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+    width: 100%;
+  }
+
+  .footer-imagen {
+    width: 250px;
+  }
+}
+
+/* ====== TABLETS PEQUEÑAS / MÓVILES GRANDES (≤ 768px) ====== */
+@media (max-width: 768px) {
+
+  /* HEADER */
+  .caja-navegacion ul {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .caja-logo img {
+    width: 55%;
+  }
+
+  /* BANNER */
+  .caja-banner {
+    height: 65vh;
+  }
+
+  .banner-contenido h2 {
+    font-size: 1.4rem;
+  }
+
+  .boton-banner {
+    font-size: 18px;
+    padding: 12px 26px;
+  }
+
+  /* MISIÓN & VISIÓN */
+  .contenido-mision-vision h2 {
+    font-size: 40px;
+  }
+
+  .contenido-mision-vision p {
+    font-size: 16px;
+  }
+
+  /* COMO LO HACEMOS */
+  .titulo-hacemos h2 {
+    font-size: 38px;
+  }
+
+  .carrusel {
+    width: 100%;
+    padding: 6%;
+  }
+
+  .carrusel h2 {
+    font-size: 24px;
+  }
+
+  .carrusel p {
+    font-size: 15px;
+  }
+
+  .imagenes {
+    width: 50%;
+  }
+
+  /* TRAYECTORIA */
+  .nuestra-trayectoria h2 {
+    font-size: 40px;
+  }
+
+  .logos {
+    width: 120px;
+  }
+
+  /* FOOTER */
+  .footer-imagen {
+    width: 200px;
+  }
+
+  .informacion h2 {
+    font-size: 20px;
+  }
+
+  .informacion a {
+    font-size: 14px;
+  }
+}
+
+/* ====== MÓVILES (≤ 480px) ====== */
+@media (max-width: 480px) {
+
+  /* HEADER */
+  .caja-logo img {
+    width: 70%;
+  }
+
+  .caja-navegacion ul {
+    gap: 10px;
+  }
+
+  .caja-navegacion li a {
+    font-size: 17px;
+  }
+
+  /* BANNER */
+  .caja-banner {
+    height: 60vh;
+  }
+
+  .banner-contenido h2 {
+    font-size: 1.2rem;
+  }
+
+  .boton-banner {
+    font-size: 16px;
+    padding: 10px 22px;
+  }
+
+  /* MISIÓN Y VISIÓN */
+  .contenido-mision-vision h2 {
+    font-size: 32px;
+  }
+
+  .contenido-mision-vision p {
+    font-size: 15px;
+  }
+
+  .imagen-mv {
+    width: 200px;
+  }
+
+  /* COMO LO HACEMOS */
+  .titulo-hacemos h2 {
+    font-size: 30px;
+  }
+
+  .carrusel {
+    width: 100%;
+  }
+
+  .imagenes {
+    width: 60%;
+  }
+
+  /* TRAYECTORÍA */
+  .nuestra-trayectoria h2 {
+    font-size: 34px;
+  }
+
+  .logos {
+    width: 100px;
+  }
+
+  /* FOOTER */
+  .footer-imagen {
+    width: 160px;
+  }
+
+  .informacion h2 {
+    font-size: 18px;
+  }
+
+  .informacion a {
+    font-size: 13px;
+  }
+}

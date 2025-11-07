@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Tratamiento de Datos Personales — Horus Health</title>
+  <meta name="description" content="Política de Tratamiento de Datos Personales de Horus Health. Marco legal, derechos de titulares y medidas de seguridad." />
+  <link rel="stylesheet" href="tratamiento-datos.css">
+</head>
+<body>
+  <main class="container" role="main">
+    <h1>Política de Tratamiento de Datos Personales</h1>
+    <p class="small">Horus Health — Última actualización: <strong>28 de octubre de 2025</strong></p>
+
+    <h2>1. Objetivo</h2>
+    <p>La presente Política de Tratamiento de Datos Personales tiene por objeto establecer los lineamientos generales aplicables a la recolección, almacenamiento, uso, circulación, supresión y demás operaciones sobre datos personales realizadas por <strong>Horus Health</strong>, en cumplimiento de la Ley 1581 de 2012, el Decreto 1377 de 2013 y demás normas concordantes.</p>
+
+    <h2>2. Alcance</h2>
+    <p>Esta política aplica a los datos personales de empleados, exempleados, proveedores, contratistas, clientes, aliados y cualquier tercero cuya información sea obtenida, conservada o administrada por Horus Health en el desarrollo de sus actividades empresariales.</p>
+
+    <h2>3. Definiciones</h2>
+    <p>Para efectos de la presente política se adoptan las definiciones establecidas por la normativa colombiana: dato personal, dato sensible, titular, tratamiento, responsable del tratamiento y autorización, entre otras.</p>
+
+    <h2>4. Principios del tratamiento</h2>
+    <p>El tratamiento de datos personales se realizará conforme a los principios de legalidad, finalidad, libertad, veracidad, transparencia, acceso y circulación restringida, seguridad y confidencialidad, tal y como lo exige la legislación vigente.</p>
+
+    <h2>5. Finalidades del tratamiento</h2>
+    <p>Horus Health efectuará tratamientos de datos personales con las siguientes finalidades, entre otras necesarias para el cumplimiento de su objeto social y obligaciones legales:</p>
+    <ul>
+      <li>Administración de la relación laboral con empleados y contratistas.</li>
+      <li>Gestión contractual y operativa con proveedores y contratistas.</li>
+      <li>Mantenimiento de relaciones comerciales y cumplimiento de contratos con clientes.</li>
+      <li>Cumplimiento de obligaciones contables, fiscales, laborales y de control interno.</li>
+      <li>Análisis administrativos y estadísticos para mejora de procesos.</li>
+      <li>Garantía de seguridad y protección de activos e información de la organización.</li>
+    </ul>
+    <p>Los datos no serán tratados para finalidades diferentes sin la autorización previa del titular, salvo mandato legal.</p>
+
+    <h2>6. Derechos de los titulares</h2>
+    <p>Los titulares tienen derecho a: conocer, actualizar y rectificar sus datos; solicitar prueba de la autorización; ser informados sobre el uso de sus datos; presentar quejas ante la Superintendencia de Industria y Comercio (SIC); revocar la autorización y solicitar la supresión de sus datos cuando proceda; y acceder gratuitamente a la información que haya sido objeto de tratamiento.</p>
+
+    <h2>7. Deberes del responsable del tratamiento</h2>
+    <p>Horus Health se obliga a: garantizar el ejercicio efectivo de los derechos de los titulares; solicitar y conservar la autorización cuando proceda; informar sobre la finalidad del tratamiento; mantener condiciones de seguridad adecuadas; atender solicitudes de actualización, rectificación y supresión; y tramitar consultas y reclamos dentro de los plazos legales.</p>
+
+    <h2>8. Procedimiento para ejercer derechos</h2>
+    <p>Las solicitudes de consulta, reclamo, actualización, rectificación, supresión o revocatoria deberán ser enviadas al correo electrónico institucional:</p>
+    <p><a class="mailto" href="mailto:comunicaciones.horus@sumimedical.com">comunicaciones.horus@sumimedical.com</a></p>
+    <p class="small">Las peticiones serán atendidas conforme a los términos establecidos en la Ley 1581 de 2012 y normas reglamentarias.</p>
+
+    <h2>9. Medidas de seguridad</h2>
+    <p>Horus Health adopta medidas técnicas, administrativas y organizativas razonables para proteger los datos personales frente a pérdida, acceso no autorizado, alteración, divulgación o destrucción. Dichas medidas se revisan y actualizan periódicamente según mejores prácticas y requerimientos legales.</p>
+
+    <h2>10. Vigencia</h2>
+    <p>La presente política entra en vigencia el <strong>28 de octubre de 2025</strong> y permanecerá vigente hasta su modificación mediante acto formal de la dirección de Horus Health. Cualquier cambio será informado oportunamente a los interesados por los medios que la empresa determine.</p>
+
+    <div class="footer">Horus Health — Medellín, Colombia</div>
+  </main>
+
+  <!-- (Opcional) mismo banner simple de cookies que en el aviso -->
+  <div id="cookieBanner" class="cookie-banner" role="region" aria-label="Aviso de cookies" style="display:none">
+    <p>Usamos cookies técnicas y analíticas para mejorar la experiencia en este sitio. No recopilamos datos personales mediante cookies.</p>
+    <button id="acceptCookies" class="btn btn-accept">Aceptar</button>
+    <button id="closeCookies" class="btn btn-close">Cerrar</button>
+  </div>
+
+  <script>
+    (function(){
+      try {
+        var accepted = localStorage.getItem('hh_cookies_accepted');
+        var banner = document.getElementById('cookieBanner');
+        if(!accepted){ banner.style.display='flex'; }
+        document.getElementById('acceptCookies').addEventListener('click',function(){
+          localStorage.setItem('hh_cookies_accepted','1'); banner.style.display='none';
+        });
+        document.getElementById('closeCookies').addEventListener('click',function(){
+          banner.style.display='none';
+        });
+      } catch(e){ /* ignore */ }
+    })();
+  </script>
+</body>
+</html>
